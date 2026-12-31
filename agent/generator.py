@@ -40,7 +40,7 @@ def generate(prompt: str) -> str:
     response = client.chat.completions.create(
         model=model_name(),
         messages=[{"role": "user", "content": prompt}],
-        max_tokens=int(_env("MAX_TOKENS", "1500")),
+        max_tokens=int(_env("MAX_TOKENS", "4000")),
         temperature=0.4,
     )
     return response.choices[0].message.content or ""
