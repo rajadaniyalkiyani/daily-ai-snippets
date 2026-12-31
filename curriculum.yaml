@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------------------
+# curriculum.yaml: the only file most users ever need to edit.
+#
+# Each day the agent finds the first track whose start..end dates include today
+# and which still has unused topics, then writes one snippet for the next topic.
+# When no track is active, it opens a GitHub Issue and stops.
+# ---------------------------------------------------------------------------
+settings:
+  window_start_hour: 6      # UTC. Each day's run happens at a stable-but-varying hour
+  window_end_hour: 22       #      inside this window (see README, "Scheduling").
+  inactivity_days: 30       # pause if no human commit for this long (0 = never pause)
+  max_attempts: 3           # LLM attempts per run (errors are fed back to the model)
+
+tracks:
+  - name: dsa-python
+    language: python                 # python | javascript
+    folder: dsa-python               # saved to snippets/dsa-python/ in THIS repo
+    start: 2026-12-07
+    end: 2027-01-06
+    style: "LeetCode-style problem statement, optimal solution, complexity, edge-case tests"
+    topics:
+      - two-sum-with-hash-map
+      - valid-parentheses-with-stack
+      - reverse-a-linked-list
+      - merge-two-sorted-lists
+      - binary-search
+      - sliding-window-maximum-sum
+      - two-pointer-pair-with-target
+      - remove-duplicates-from-sorted-array
+      - rotate-array
+      - prefix-sums
+      - anagram-grouping
+      - longest-substring-without-repeating-characters
+      - detect-cycle-in-linked-list
+      - queue-using-two-stacks
+      - min-stack
+      - binary-tree-inorder-traversal
+      - level-order-traversal
+      - maximum-depth-of-binary-tree
+      - validate-binary-search-tree
+      - lowest-common-ancestor
+      - breadth-first-search-on-a-graph
+      - depth-first-search-on-a-graph
+      - number-of-islands
+      - topological-sort
+      - dijkstra-shortest-path
+      - fibonacci-with-memoization
+      - climbing-stairs-dynamic-programming
+      - coin-change
+      - longest-common-subsequence
+      - quicksort-implementation
+
+  # Example of a second track that publishes to a DIFFERENT repo.
+  # Needs the MY_GITHUB_TOKEN secret (fine-grained PAT, Contents: read & write
+  # on that one repo only). Remove target_repo to keep files in this repo.
+  - name: javascript-fundamentals
+    language: javascript
+    folder: javascript-fundamentals
+    # target_repo: your-name/js-notes
+    # target_branch: main
+    start: 2027-01-07
+    end: 2027-02-05
+    style: "short explanation in comments, modern ES2022 syntax, runnable examples"
+    topics:
+      - closures
+      - promises-and-async-await
+      - array-map-filter-reduce
+      - debounce-and-throttle
+      - deep-clone-an-object
+      - event-emitter-class
+      - currying-and-partial-application
+      - memoize-function
+      - flatten-nested-arrays
+      - promise-all-from-scratch
+      - lru-cache
+      - binary-search-in-javascript
