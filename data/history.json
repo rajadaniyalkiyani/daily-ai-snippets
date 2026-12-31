@@ -12,6 +12,16 @@
           "url": "snippets/dsa-python/2026-12-31-two-sum-with-hash-map-return-pair-with-smallest-first-index.py",
           "repo": null,
           "model": "openai/gpt-oss-120b"
+        },
+        {
+          "topic": "valid-parentheses-with-stack",
+          "title": "Valid Parentheses Using a Stack",
+          "summary": "Demonstrates the classic stack‑based solution to the LeetCode “Valid Parentheses” problem.",
+          "date": "2026-12-31",
+          "path": "snippets/dsa-python/2026-12-31-valid-parentheses-using-a-stack.py",
+          "url": "snippets/dsa-python/2026-12-31-valid-parentheses-using-a-stack.py",
+          "repo": null,
+          "model": "openai/gpt-oss-120b"
         }
       ],
       "failures": {}
