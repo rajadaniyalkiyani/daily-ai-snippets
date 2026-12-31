@@ -74,11 +74,13 @@ def _check_javascript(code: str, workdir: str) -> tuple[bool, str]:
 
 _CHECKERS = {"python": _check_python, "javascript": _check_javascript}
 
+MAX_LINES = 120
+
 
 def validate(language: str, code: str) -> tuple[bool, str]:
     """Return (ok, message). On failure the message is fed back to the LLM."""
-     if len(code.splitlines()) > 120:
-        return False, "File is too long (over 120 lines). Simplify it."
+    if len(code.splitlines()) > MAX_LINES:
+        return False, f"File is too long (over {MAX_LINES} lines). Simplify it."
     checker = _CHECKERS.get(language)
     if checker is None:
         return False, f"Unsupported language: {language}"
