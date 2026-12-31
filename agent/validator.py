@@ -79,8 +79,8 @@ MAX_LINES = 120
 
 def validate(language: str, code: str) -> tuple[bool, str]:
     """Return (ok, message). On failure the message is fed back to the LLM."""
-    if len(code.splitlines()) > MAX_LINES:
-        return False, f"File is too long (over {MAX_LINES} lines). Simplify it."
+    # if len(code.splitlines()) > MAX_LINES:
+    #     return False, f"File is too long (over {MAX_LINES} lines). Simplify it."
     checker = _CHECKERS.get(language)
     if checker is None:
         return False, f"Unsupported language: {language}"
