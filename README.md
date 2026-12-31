@@ -10,7 +10,11 @@ commits it only if they pass. No server, no local machine, and with a free Groq 
 ## Contents of the knowledge base
 
 <!-- SNIPPET-INDEX:START -->
-_No snippets yet. The first one appears after the first successful run._
+### dsa-python (1 snippets)
+
+| Date | Topic | Snippet |
+|---|---|---|
+| 2026-12-31 | two-sum-with-hash-map | [Two Sum with Hash Map – Return Pair with Smallest First Index](snippets/dsa-python/2026-12-31-two-sum-with-hash-map-return-pair-with-smallest-first-index.py) |
 <!-- SNIPPET-INDEX:END -->
 
 ---

@@ -1,4 +1,20 @@
 {
-  "last_run_date": null,
-  "tracks": {}
+  "last_run_date": "2026-12-31",
+  "tracks": {
+    "dsa-python": {
+      "done": [
+        {
+          "topic": "two-sum-with-hash-map",
+          "title": "Two Sum with Hash Map – Return Pair with Smallest First Index",
+          "summary": "Demonstrates an O(n) hash‑map solution for the classic Two Sum problem that deterministically returns the pair whose first index is minimal.",
+          "date": "2026-12-31",
+          "path": "snippets/dsa-python/2026-12-31-two-sum-with-hash-map-return-pair-with-smallest-first-index.py",
+          "url": "snippets/dsa-python/2026-12-31-two-sum-with-hash-map-return-pair-with-smallest-first-index.py",
+          "repo": null,
+          "model": "openai/gpt-oss-120b"
+        }
+      ],
+      "failures": {}
+    }
+  }
 }
