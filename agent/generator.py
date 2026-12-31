@@ -68,6 +68,13 @@ Write ONE complete, self-contained {track.language} source file with:
 2. A clean, readable solution. Standard library only; no network, no file I/O, no input().
 3. Tests at the bottom that use assertions, cover edge cases, run when the file is executed
    directly, and print "All tests passed" on success. {test_hint}
+   Rules for quality:
+- Use the standard, well-known version of the problem. Do NOT invent extra constraints or tie-break rules.
+- Write the simplest idiomatic solution, and return early where natural.
+- Use plain functions with snake_case names, not a class, unless the topic needs one.
+- If the problem says an answer is guaranteed, do not test impossible inputs.
+- Write 4 to 6 focused tests: typical case, edge cases, duplicates or negatives where relevant.
+- Keep the whole file under 70 lines, and keep comments short.
 The file must finish running in under 5 seconds.
 
 Reply in EXACTLY this format, with no markdown fences and nothing before or after:
