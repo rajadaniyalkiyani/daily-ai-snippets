@@ -1,5 +1,5 @@
 {
-  "last_run_date": "2026-12-31",
+  "last_run_date": "2027-01-01",
   "tracks": {
     "dsa-python": {
       "done": [
@@ -20,6 +20,16 @@
           "date": "2026-12-31",
           "path": "snippets/dsa-python/2026-12-31-valid-parentheses-using-a-stack.py",
           "url": "snippets/dsa-python/2026-12-31-valid-parentheses-using-a-stack.py",
+          "repo": null,
+          "model": "openai/gpt-oss-120b"
+        },
+        {
+          "topic": "reverse-a-linked-list",
+          "title": "Reverse a Singly Linked List (Iterative)",
+          "summary": "Demonstrates an O(n) time, O(1) space iterative solution to reverse a singly‑linked list.",
+          "date": "2027-01-01",
+          "path": "snippets/dsa-python/2027-01-01-reverse-a-singly-linked-list-iterative.py",
+          "url": "snippets/dsa-python/2027-01-01-reverse-a-singly-linked-list-iterative.py",
           "repo": null,
           "model": "openai/gpt-oss-120b"
         }

@@ -10,10 +10,11 @@ commits it only if they pass. No server, no local machine, and with a free Groq 
 ## Contents of the knowledge base
 
 <!-- SNIPPET-INDEX:START -->
-### dsa-python (2 snippets)
+### dsa-python (3 snippets)
 
 | Date | Topic | Snippet |
 |---|---|---|
+| 2027-01-01 | reverse-a-linked-list | [Reverse a Singly Linked List (Iterative)](snippets/dsa-python/2027-01-01-reverse-a-singly-linked-list-iterative.py) |
 | 2026-12-31 | two-sum-with-hash-map | [Two Sum with Hash Map – Return Pair with Smallest First Index](snippets/dsa-python/2026-12-31-two-sum-with-hash-map-return-pair-with-smallest-first-index.py) |
 | 2026-12-31 | valid-parentheses-with-stack | [Valid Parentheses Using a Stack](snippets/dsa-python/2026-12-31-valid-parentheses-using-a-stack.py) |
 <!-- SNIPPET-INDEX:END -->
