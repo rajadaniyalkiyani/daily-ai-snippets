@@ -37,8 +37,8 @@ jobs:
         run: python -m agent.main
       - name: Commit and push
         run: |
-          git config user.name "daily-snippet-bot"
-          git config user.email "daily-snippet-bot@users.noreply.github.com"
+          git config user.name "rajadaniyalkiyani"
+          git config user.email "208592846+rajadaniyalkiyani@users.noreply.github.com"
           git add snippets data README.md
           if git diff --cached --quiet; then
             echo "Nothing to commit."
